@@ -1,3 +1,4 @@
+
 Výška bloku: 0
         Hash bloku: 0007775572907023d80a99c0f90e6c19dde7659d7f343434c5347d40a4c53db8
         Hash předchozího: -
@@ -37,3 +38,7 @@ Výška bloku: 4
         Data RAW: 452154 -> (Random číslo)
         Nonce: 21229367
         Obtížnost: 6
+
+
+
+
